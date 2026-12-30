@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original community package icon for lfy-qinglong (TerraMaster TOS 7).
+  Geometric jade clock-ring with terminal prompt emblem and community container badge.
+  Independent original artwork; not affiliated with the QingLong project.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="QingLong Community Package">
+  <circle cx="240" cy="240" r="186" fill="#064E3B" stroke="#10B981" stroke-width="20"/>
+  <circle cx="240" cy="240" r="146" fill="none" stroke="#34D399" stroke-opacity="0.55" stroke-width="8" stroke-dasharray="8 68.45"/>
+  <line x1="240" y1="84" x2="240" y2="108" stroke="#A7F3D0" stroke-width="12" stroke-linecap="round"/>
+  <line x1="372" y1="240" x2="396" y2="240" stroke="#A7F3D0" stroke-width="12" stroke-linecap="round"/>
+  <line x1="240" y1="372" x2="240" y2="396" stroke="#A7F3D0" stroke-width="12" stroke-linecap="round"/>
+  <line x1="84" y1="240" x2="108" y2="240" stroke="#A7F3D0" stroke-width="12" stroke-linecap="round"/>
+  <rect x="148" y="168" width="184" height="144" rx="24" fill="#022C22" stroke="#6EE7B7" stroke-width="10"/>
+  <path d="M188 214 L224 240 L188 266" fill="none" stroke="#34D399" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="242" y1="266" x2="292" y2="266" stroke="#A7F3D0" stroke-width="16" stroke-linecap="round"/>
+  <g transform="translate(392 392)">
+    <circle cx="0" cy="0" r="68" fill="#047857" stroke="#ECFDF5" stroke-width="10"/>
+    <path d="M0 -34 L30 -17 L0 0 L-30 -17 Z" fill="#D1FAE5"/>
+    <path d="M-30 -17 L0 0 L0 34 L-30 17 Z" fill="#6EE7B7"/>
+    <path d="M30 -17 L0 0 L0 34 L30 17 Z" fill="#34D399"/>
+  </g>
+</svg>

@@ -1,0 +1,181 @@
+[zh-cn]
+name = "青龙 QingLong (Community)"
+auth = "LFY"
+descript = "支持 Python3、JavaScript、Shell 与 TypeScript 的定时任务与脚本管理平台，提供 Web 管理界面、任务日志、消息通知、环境变量与依赖管理功能，所有脚本与数据均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 青龙 QingLong（Apache-2.0）打包，非官方出品。上游项目：https://github.com/whyour/qinglong"
+release_note = "1. 首次发布 2.25.0，原样引用官方 Docker Hub 多架构 Debian 镜像 whyour/qinglong:2.25.0-debian（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 5432:5432）运行，采用内置 Node.js 调度器（QL_SCHEDULER=node），数据持久化至 ./data:/ql/data，内置 /api/health 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine。默认通过端口 15700 访问 Web 界面（独立应用认证）；首次访问请完成 Web 初始化向导并创建管理员账号与密码。如需公网访问，建议配置 HTTPS 反向代理。"
+
+[zh-hk]
+name = "青龍 QingLong (Community)"
+auth = "LFY"
+descript = "支援 Python3、JavaScript、Shell 與 TypeScript 的定時任務與腳本管理平台，提供 Web 管理介面、任務日誌、訊息通知、環境變數與相依套件管理功能，所有腳本與資料均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 青龍 QingLong（Apache-2.0）打包，非官方出品。上游專案：https://github.com/whyour/qinglong"
+release_note = "1. 首次發佈 2.25.0，原樣引用官方 Docker Hub 多架構 Debian 映像 whyour/qinglong:2.25.0-debian（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 5432:5432）執行，採用內建 Node.js 排程器（QL_SCHEDULER=node），資料持久化至 ./data:/ql/data，內建 /api/health 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine。預設透過連接埠 15700 存取 Web 介面（獨立應用認證）；首次存取請完成 Web 初始化精靈並建立管理員帳號與密碼。如需公網存取，建議設定 HTTPS 反向代理。"
+
+[en-us]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[ko-kr]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[ja-jp]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[de-de]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[fr-fr]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[it-it]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[es-es]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[hu-hu]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[pl-pl]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[tr-tr]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[ru-ru]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[pt-pt]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[cs-cz]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[da-dk]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[nl-nl]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[nb-no]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[sv-se]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[el-gr]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[ro-ro]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[th-th]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[vi-vn]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[id-id]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[ar-sa]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."
+
+[he-il]
+name = "QingLong (Community)"
+auth = "LFY"
+descript = "A scheduled task and script management platform supporting Python3, JavaScript, Shell, and TypeScript with a Web UI, execution logs, notifications, environment variables, and dependency management, keeping all scripts and data on your local NAS. Unofficial third-party package based on the open-source QingLong project (Apache-2.0 License). Upstream: https://github.com/whyour/qinglong"
+release_note = "1. Initial release 2.25.0, unmodified packaging of the official Docker Hub multi-arch Debian image whyour/qinglong:2.25.0-debian (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 5432:5432) with the built-in Node.js scheduler (QL_SCHEDULER=node), persistent ./data:/ql/data storage, and /api/health healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 15700 with QingLong's own authentication; complete the first-visit Web initialization wizard to create the administrator username and password. Configure an HTTPS reverse proxy for public access."

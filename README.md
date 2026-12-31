@@ -139,3 +139,11 @@ cd lfy-qinglong
 - **打包文件许可证**：本仓库中的 TOS 7 打包配置、构建脚本、原创图标与说明文档（`src/`、`build.sh`、`README.md`）采用 **MIT License** 发布，详见 [LICENSE](./LICENSE)。
 - **上游软件许可证**：上游项目 **青龙 QingLong**（<https://github.com/whyour/qinglong>，`Copyright 2021 WHYOUR <https://github.com/whyour>`）采用 **Apache License, Version 2.0** 开源，完整未删节的 Apache-2.0 许可证全文附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方发布的 `whyour/qinglong:2.25.0-debian` 镜像，未修改或重新编译任何上游 QingLong 源码或镜像内容。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-qinglong-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: The panel itself calls no third-party APIs by default. Scripts and tasks you add may connect to services you choose; review scripts before running them, as they execute with the app container user permissions.

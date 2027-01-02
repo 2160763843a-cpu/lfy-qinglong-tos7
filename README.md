@@ -156,3 +156,7 @@ Third-party API disclosure: The panel itself calls no third-party APIs by defaul
 - C3/C4/C5/C6：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-qinglong-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；面板默认不调用第三方 API，用户自行添加的脚本/任务连接的服务由用户决定，实际行为与声明一致。
 - S11：容器以非 root `5432:5432` 运行，无 privileged、无 host 网络，数据目录为相对 bind mount 并归该用户所有。
 - T1（CVE）：2027-01-01 以 Trivy 0.69.3 扫描官方镜像 whyour/qinglong:2.25.0-debian，共 4 个 CRITICAL、212 个 HIGH。绝大多数位于 Debian 12 基础库（krb5、curl、sqlite3、openssh-client、zlib 等，同一 CVE 在多个包重复计数，Debian 暂无修复版本）及镜像内置 Node 工具链（pnpm 8.3.1、tar、brace-expansion 等）；本包原样引用官方镜像不做修改，无法在打包层单独升级这些组件，将在上游发布基于新版基础镜像/依赖的修复版本后第一时间升级。部署于局域网、非 root（5432:5432）运行；青龙会执行用户脚本，未修复前切勿直接暴露公网，并只运行可信脚本。
+
+### aarch64 审核整改说明（清单 TOS-APP-CL-20270101-01）
+
+2027-01-02 aarch64 版有条件批准上架，整改项 C10/C3/T1 与 x86_64 版相同：C10 源码仓库公开、README 完整；C3 隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-qinglong-tos7/blob/main/PRIVACY.md）；T1 见上文 Trivy 0.69.3 扫描结论（官方镜像 whyour/qinglong:2.25.0-debian 多架构同版，4 个 CRITICAL、212 个 HIGH 多在 Debian 12 基础库与内置 Node 工具链，本包原样引用官方镜像，上游修复后第一时间升级，局域网非 root 运行、切勿直接暴露公网且只运行可信脚本）。下个版本提交时将引用本清单号复核。
